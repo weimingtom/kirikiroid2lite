@@ -605,9 +605,9 @@ https://store.steampowered.com/app/1559760/Island_Diary/
 https://watakubi.com/islanddiary/    
 https://www.ymgal.games/co/article/158867700825718784  
 * [Unencrypted? support English and Traditional Chinese text] Your Diary +    
-https://store.steampowered.com/app/761700/Your_Diary/  
-* [Encrypted, some Unencrypted? and .txt.scn] Letters From a Rainy Day -Oceans and Lace-, ツユチル・レター～海と栞に雨音を～, 梅时露霁书~雨潺海汐间~ 体验版, tsuyuchiru1_trial  
-https://store.steampowered.com/app/1637370/梅时露霁书雨潺海汐间/  
+https://store.steampowered.com/app/761700/Your_Diary/   
+* [Encrypted, some Unencrypted? and .txt.scn] Letters From a Rainy Day -Oceans and Lace-, ツユチル・レター～海と栞に雨音を～, 梅时露霁书～雨潺海汐间～ 体验版, tsuyuchiru1_trial    
+https://store.steampowered.com/app/1637370/梅时露霁书雨潺海汐间/    
 
 ##  (TODO, Please buy steam games) steam games from China  
 * [Encrypted?] Memory Oblivion Box, 回忆忘却之匣, mob  
