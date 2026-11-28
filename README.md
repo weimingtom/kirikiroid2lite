@@ -520,6 +520,7 @@ https://www.igdb.com/game_engines/onscripter
 * [Encrypted] osana_tri.exe, https://www.vogons.org/viewtopic.php?t=53980, 幼なじみは大統領 体験版, osana_trial.exe, TVP(KIRIKIRI) 2 core / Scripting Platform for Win32, 2.31.2009.825, 2009/9/9  
 * [Encrypted] 115, Fate／hollow ataraxia 汉化 绿色硬盘版, FateFD.exe, FateHA汉化版, TVP(KIRIKIRI) 2 core / Scripting Platform for Win32, 2.25.11.909, 创建日期不明 (2011/10/07)  
 * [Encrypted] 115, 命运长夜.fate.stay.night.rar, Fate.exe, 汉化版, TVP(KIRIKIRI) 2 core / Scripting Platform for Win32， 2.19.19.806, 2008/8/17   
+* (TO BUY) 《梅时露霁书~雨潺海汐间~》  
 
 ## (TODO, Please buy steam games) steam games from Japan
 * [Unencrypted?] KamiYaba: Destiny on a Dicey Deadline, KamiYaba, 太依赖咒术的我未来堪忧。  
@@ -605,6 +606,8 @@ https://watakubi.com/islanddiary/
 https://www.ymgal.games/co/article/158867700825718784  
 * [Unencrypted? support English and Traditional Chinese text] Your Diary +    
 https://store.steampowered.com/app/761700/Your_Diary/  
+* [Encrypted, some Unencrypted? and .txt.scn] Letters From a Rainy Day -Oceans and Lace-, ツユチル・レター～海と栞に雨音を～, 梅时露霁书~雨潺海汐间~ 体验版, tsuyuchiru1_trial  
+https://store.steampowered.com/app/1637370/梅时露霁书雨潺海汐间/  
 
 ##  (TODO, Please buy steam games) steam games from China  
 * [Encrypted?] Memory Oblivion Box, 回忆忘却之匣, mob  
