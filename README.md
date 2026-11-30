@@ -324,7 +324,6 @@ konomi2.zip, konomi.gif
 * (TODO) 花帰葬  
 * (TODO) ひまわり
 * (TODO) 継照～ツギノテラス～
-* (TODO) Criss Cross, 十字交错的未来, 十字纵横的未来, クリスクロス  
 * (TODO) 
 * ===NOTE，以下仅记录===
 * [Unencrypted, but .ks.scn]  torp_0030t.zip, 恋する乙女と守護の楯 ～薔薇の聖母～ 体験版, https://dlsoft.dmm.co.jp/detail/torp_0030/, TVP(KIRIKIRI) 2 core / Scripting Platform for Win32, 2.31.2013.330, 2016/2/11      
@@ -1580,6 +1579,7 @@ https://baike.baidu.com/item/叙事曲/7023758
 
 注：吐槽，这背景素材眼熟
 ```
+* [Unencrypted?] Criss Cross, 十字交错的未来, 十字纵横的未来, クリスクロス, 其实不是日文游戏，应该是国产galgame, xxxxxxxx_Criss_Cross.CHS.Green.rar from touch gal, by The NVL Maker, Croiss_Cross.exe, TVP(KIRIKIRI) Z core / Scripting Platform for Win32, 1.2.0.3, tpwin32.exe, 内附制作人信息(image.xp3/完整.png)  
 * ===NOTE, 以下仅记录===
 * (TODO, to BUY) steam, Melody of Iris-虹色旋律-(Full Color ver.)  
 https://store.steampowered.com/app/737710/  
