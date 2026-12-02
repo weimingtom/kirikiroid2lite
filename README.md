@@ -324,6 +324,7 @@ konomi2.zip, konomi.gif
 * (TODO) 花帰葬  
 * (TODO) ひまわり
 * (TODO) 継照～ツギノテラス～
+* (TODO ?) 魔法少女的哥哥～拙劣谎言和不良少年～, 魔法少女的哥哥, 魔法少女の兄 ～下手な嘘と不良少年～
 * (TODO) 
 * ===NOTE，以下仅记录===
 * [Unencrypted, but .ks.scn]  torp_0030t.zip, 恋する乙女と守護の楯 ～薔薇の聖母～ 体験版, https://dlsoft.dmm.co.jp/detail/torp_0030/, TVP(KIRIKIRI) 2 core / Scripting Platform for Win32, 2.31.2013.330, 2016/2/11      
