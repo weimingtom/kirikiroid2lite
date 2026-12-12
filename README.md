@@ -1585,6 +1585,7 @@ https://baike.baidu.com/item/叙事曲/7023758
 * (TODO, to BUY) steam, Melody of Iris-虹色旋律-(Full Color ver.)  
 https://store.steampowered.com/app/737710/  
 * projects_20241018.7z
+* (TODO, to BUY) 绯色的记忆之痕, 刻痕前传？, 有两版, 网上只有安卓版（《绯色的记忆之痕免费版.zip》也是安卓版只不过更大而且是unity）, 如果要kirikiri引擎版可能只能买实体版，但我还没买（考虑中，但我其实不太想买）   
 
 ## Links about other Kirikiri and steam games list
 * https://github.com/zeas2/Kirikiroid2_patch/issues/16  
