@@ -309,7 +309,7 @@ konomi2.zip, konomi.gif
 * (TODO) 9-nine-ここのつここのかここのいろ, 9-nine-九次九日九重色
 * (TODO) 魔法使いの夜, 魔法使之夜
 * (TODO) Fate/hollow ataraxia, FHA  
-* (TODO) Fate/stay night, 命运之夜     
+* (TODO) Fate/stay night, 命运之夜 (这是我的说法不是常用译名, 一般译作: 命运之夜, 或, 命运守护夜)     
 * (TODO) 幼なじみとの暮らし方
 * (TODO) ひまわりのチャペルできみと
 * (TODO) 接待倶楽部
