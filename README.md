@@ -521,7 +521,9 @@ https://www.igdb.com/game_engines/onscripter
 * [Encrypted] osana_tri.exe, https://www.vogons.org/viewtopic.php?t=53980, 幼なじみは大統領 体験版, osana_trial.exe, TVP(KIRIKIRI) 2 core / Scripting Platform for Win32, 2.31.2009.825, 2009/9/9  
 * [Encrypted] 115, Fate／hollow ataraxia 汉化 绿色硬盘版, FateFD.exe, FateHA汉化版, TVP(KIRIKIRI) 2 core / Scripting Platform for Win32, 2.25.11.909, 创建日期不明 (2011/10/07)  
 * [Encrypted] 115, 命运长夜.fate.stay.night.rar, Fate.exe, 汉化版, TVP(KIRIKIRI) 2 core / Scripting Platform for Win32， 2.19.19.806, 2008/8/17   
-* (Steam, TO BUY) 流星 -a wish star-, 流る星 -a wish star-, https://store.steampowered.com/app/3034450/流星_a_wish_star/   
+* (Steam, TO BUY) 流星 -a wish star-, 流る星 -a wish star-   
+https://store.steampowered.com/app/3034450/流星_a_wish_star/      
+https://nanacan.babymilk.jp/nagaruboshi/   
 
 ## (TODO, Please buy steam games) steam games from Japan
 * [Unencrypted?] KamiYaba: Destiny on a Dicey Deadline, KamiYaba, 太依赖咒术的我未来堪忧。  
