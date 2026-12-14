@@ -1704,6 +1704,13 @@ https://github.com/libsdl-org/SDL/releases/download/release-2.32.8/SDL2-devel-2.
 ```
 error: '_beginthreadex' undeclared (first use in this function); did you mean 'SDL_beginthread'?
 ```
+* About Error, mingw64: signature from "Christoph Reiter (MSYS2 development key) <reiter.christoph@gmail.com>" is unknown trust  
+See also : https://github.com/sandboxie-plus/Sandboxie/issues/3466    
+Solve:  
+```
+rm -r /etc/pacman.d/gnupg/ && pacman-key --init && while ! pacman-key --populate msys2; do continue; done
+```
+See also https://github.com/weimingtom/FelineSystem2_fork/blob/master/Makefile.msys2#L3  
 
 ## Minimum version of Cocos2d-x  
 * VS2013 version cocos2d-x 3.6, see   
