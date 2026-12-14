@@ -613,6 +613,7 @@ http://lily-spinel.com/tsuyuchiru1/
 * [Unencrypted?] 流星 -a wish star-, 流る星 -a wish star-, Nagaruboshi.exe   
 https://store.steampowered.com/app/3034450/流星_a_wish_star/      
 https://nanacan.babymilk.jp/nagaruboshi/   
+(TODO) (package版补丁) 流る星R18修正パッチ0809.zip, (steam版补丁) 流る星R18パッチインストーラー.zip  
 
 ##  (TODO, Please buy steam games) steam games from China  
 * [Encrypted?] Memory Oblivion Box, 回忆忘却之匣, mob  
