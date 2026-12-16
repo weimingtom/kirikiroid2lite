@@ -1585,11 +1585,12 @@ https://baike.baidu.com/item/叙事曲/7023758
 注：吐槽，这背景素材眼熟
 ```
 * [Unencrypted?] Criss Cross, 十字交错的未来, 十字纵横的未来, クリスクロス, 其实不是日文游戏，应该是国产galgame, xxxxxxxx_Criss_Cross.CHS.Green.rar from touch gal, by The NVL Maker, Croiss_Cross.exe, TVP(KIRIKIRI) Z core / Scripting Platform for Win32, 1.2.0.3, tpwin32.exe, 内附制作人信息(image.xp3/完整.png)  
+* [Encrypted] 刻痕 -前传 | 绯色的记忆之痕, 实体珍藏版 version 2.01, 有两版, 网上只有安卓版（《绯色的记忆之痕免费版.zip》也是安卓版只不过更大而且是unity）, 如果要kirikiri引擎版可能只能买实体版，但我还没买（考虑中，但我其实不太想买）, 已买, exe报病毒, 绯色的记忆之痕.exe, 绯色的记忆之痕-epver.exe，AngelsEngine by 雪夜之魂, 2.31.2013.411, 原文件名Ex-krkr.exe, 2013/12/28 6:37, 绯色的记忆之痕-实体珍藏版压缩包.rar, 绯色的记忆之痕 实体珍藏版.iso, 绯色的记忆之痕Audio CD.iso.bin      
+
 * ===NOTE, 以下仅记录===
 * (TODO, to BUY) steam, Melody of Iris-虹色旋律-(Full Color ver.)  
 https://store.steampowered.com/app/737710/  
 * projects_20241018.7z
-* (TODO, to BUY) 绯色的记忆之痕, 刻痕前传？, 有两版, 网上只有安卓版（《绯色的记忆之痕免费版.zip》也是安卓版只不过更大而且是unity）, 如果要kirikiri引擎版可能只能买实体版，但我还没买（考虑中，但我其实不太想买）   
 
 ## Links about other Kirikiri and steam games list
 * https://github.com/zeas2/Kirikiroid2_patch/issues/16  
