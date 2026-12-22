@@ -259,6 +259,7 @@ konomi2.zip, konomi.gif
 * [Unpacked] 2-4875934262-cd.iso, 1-4875934262-lowres.pdf, https://archive.org/details/4875934262_game_production_using_kirikiri_and_kag/0-4875934262/,  吉里吉里/KAGではじめるゲーム制作 : タグでノベルゲームが簡単にできる!, kr2_218r2.lzh, krkr.eXe, TVP(KIRIKIRI) 2 core / Scripting Platform for Win32, 2.18.0.713, 2003/3/6   
 * [Unencrypted?, .scn] d_733479t.zip, ダンジョンアンドブライド体験版, 地下城与新娘体验版, https://www.dmm.co.jp/dc/doujin/-/detail/=/cid=d_733479/, demo.exe and demo64.exe, demo.exe:TVP(KIRIKIRI) 2 core / Scripting Platform for Win32, 2.32.2.426, 2010/10/26, demo64.exe: TVP(KIRIKIRI) Z core / Scripting Platform for Win32, 1.3.3.7, 2016/8/10  
 * [Unencrypted?] NagaruboshiTrial.exe, 流る星 -a wish star- 体験版, RJ01214934_trial.zip, https://nanacan.babymilk.jp/nagaruboshi/, https://www.dlsite.com/maniax/announce/=/product_id/RJ01214934.html, TVP(KIRIKIRI) 2 core / Scripting Platform for Win32, 2.32.2.426, 2024/7/9  
+* [Unencrypted, one exe, no xp3, plugin outside, open exe] harvest12_trial.exe, 「収穫の十二月」体験版DL, http://www.talestune.com/h12/h12do.html, TVP(KIRIKIRI) 2 core / Scripting Platform for Win32, 2.30.2.416, 2011/2/24  
 
 * ===NOTE, 以下仅记录===
 * _ons_all_1, Downloads_index_20211026.rar, krkr游戏目录.xlsx, 约346行, ONS目录.xlsx, 约180行, _ons_all_2        
