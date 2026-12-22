@@ -672,7 +672,9 @@ NOTE: Only tested with Crass-source.7z txxx=xxx param under windows xp and 雾�
 正式版订购地址：http://sptime.taobao.com
 ```
 * [Unencrypted?] 真恋-寄语枫秋-.rar, with exe, no plugin dlls, TVP(KIRIKIRI) 2 core / Scripting Platform for Win32, 2.32.1.426, 2013/7/28  
-* [Unencrypted?] 星月夜EP3_DEMO.rar, 115, krkr.eXe, TVP(KIRIKIRI) 2 core / Scripting Platform for Win32, 2.28.1.9906, 2007/1/1, (????) same as 【风翼整理】星月夜（体验版）.rar (???)  
+* [Unencrypted?] 星月夜EP3_DEMO.rar, 115, krkr.eXe, TVP(KIRIKIRI) 2 core / Scripting Platform for Win32, 2.28.1.9906, 2007/1/1, (????) same as 【风翼整理】星月夜（体验版）.rar (???)     
+游戏收集.txt   
+http://xyym2008.blog.163.com/blog/static/594213982010111485934648/   
 ```
 《星月夜~Seven tales in Spiral》EPISODE 3 试玩版使用说明
 
@@ -711,7 +713,8 @@ NOTE: Only tested with Crass-source.7z txxx=xxx param under windows xp and 雾�
 ```
 * [Encrypted] 虹色旋律～The Melody of Iris～demo2011.exe, 虹色旋律/demo.rar  
 * [Unencrypted and unpacked] (第九日, 疑似百度盘上泄露源代码的git版) 9thavg.zip (krkr.exe is TVP(KIRIKIRI) 2 core / Scripting Platform for Win32, 2.30.2.420, 2012/11/20, 简体中文)    
-* [Unencrypted] (touchgal, no exe, mobile version, with patch.xp3) 第九日.zip, (第九日试玩版, touchgal, no patch.xp3, 9th-trial - Exe, the9thDay.exe is TVP(KIRIKIRI) 2 core / Scripting Platform for Win32, 2016/1/11, 2.30.2.420) 3DMGAME_djr.CHS.Green.rar
+* [Unencrypted] (touchgal, no exe, mobile version, with patch.xp3) 第九日.zip, (第九日试玩版, touchgal, no patch.xp3, 9th-trial - Exe, the9thDay.exe is TVP(KIRIKIRI) 2 core / Scripting Platform for Win32, 2016/1/11, 2.30.2.420) 3DMGAME_djr.CHS.Green.rar   
+第九日-the 9th day-, http://tieba.baidu.com/p/1705158253   
 ```
 3DMGAME_djr.CHS.Green.rar
 
