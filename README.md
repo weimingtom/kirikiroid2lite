@@ -525,6 +525,8 @@ https://www.igdb.com/game_engines/onscripter
 * [Encrypted] 115, Fate／hollow ataraxia 汉化 绿色硬盘版, FateFD.exe, FateHA汉化版, TVP(KIRIKIRI) 2 core / Scripting Platform for Win32, 2.25.11.909, 创建日期不明 (2011/10/07)  
 * [Encrypted] 115, 命运长夜.fate.stay.night.rar, Fate.exe, 汉化版, TVP(KIRIKIRI) 2 core / Scripting Platform for Win32， 2.19.19.806, 2008/8/17   
 * [Encrypted, .scn, xp3dec.tpm] 1526miko5005t.zip, 初恋タイムカプセル～幼馴染みとキャッキャうふふ～ 体験版, https://www.dmm.co.jp/mono/pcgame/-/detail/=/cid=1526miko5005/, hatsutime.exe, TVP(KIRIKIRI) 2 core / Scripting Platform for Win32, 2.32.2.426, 2011/1/26   
+* (TO BUY) 永不枯萎的世界与终焉之花 - The Rainbow Appears After Flowering Rain     
+https://store.steampowered.com/app/3410630/永不枯萎的世界与终焉之花_The_Rainbow_Appears_After_Flowering_Rain/    
 
 ## (TODO, Please buy steam games) steam games from Japan
 * [Unencrypted?] KamiYaba: Destiny on a Dicey Deadline, KamiYaba, 太依赖咒术的我未来堪忧。  
