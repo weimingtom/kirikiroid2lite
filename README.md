@@ -638,6 +638,10 @@ https://store.steampowered.com/app/869870/She_is_Mermaid/
 ‌整体口碑‌：剧情虽偏经典，但人设、立绘和音乐评价不错，被玩家称为“人外美好的纯爱故事”，
 通关约几小时。‌‌
 ```
+```
+Shift+F4的调试功能没关
+??? tools/win32dialog.dll, tools/win32dialog.tjs  
+```
 
 ##  (TODO, Please buy steam games) steam games from China  
 * [Encrypted?] Memory Oblivion Box, 回忆忘却之匣, mob  
